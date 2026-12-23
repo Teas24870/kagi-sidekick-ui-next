@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Kagi Subdomain Takeover — F-015 PoC</title>
+<style>
+ body{font-family:system-ui,Segoe UI,Roboto,sans-serif;background:#0f1117;color:#e6e6e6;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0}
+ .card{background:#171a23;border:1px solid #2a2f3d;border-radius:12px;padding:40px 48px;max-width:640px;box-shadow:0 8px 40px rgba(0,0,0,.4)}
+ h1{font-size:22px;margin:0 0 6px;color:#7cc4ff}
+ .url{font-family:ui-monospace,Menlo,Consolas,monospace;background:#0b0d12;border:1px solid #2a2f3d;border-radius:8px;padding:10px 14px;font-size:13px;color:#ffd479;word-break:break-all;margin:18px 0}
+ p{font-size:14px;line-height:1.6;color:#c9ced8}
+ .tag{display:inline-block;background:#1f6feb22;border:1px solid #1f6feb66;color:#7cc4ff;border-radius:999px;padding:3px 12px;font-size:12px;font-weight:600;margin-bottom:14px}
+ small{color:#8b93a3}
+</style>
+</head>
+<body>
+<div class="card">
+  <span class="tag">F-015 — Subdomain Takeover PoC</span>
+  <h1>Kagi — dangling GitHub Pages CNAME claimed</h1>
+  <div class url">https://sidekick-ui-next.kagi.com/</div>
+  <p>This page is being served from <b>sidekick-ui-next.kagi.com</b> — a first-party Kagi subdomain whose CNAME dangles to an unclaimed GitHub Pages project (<code>kagi-sidekick-ui-next.pages.dev</code>). It is now under the control of a controlled test repo.</p>
+  <p>Findings F-015 &middot; 2026-12-23 &middot; contact <b>security@kagi.com</b></p>
+  <small>PoC is temporary — the claiming repo will be removed.</small>
+</div>
+</body>
+</html>
